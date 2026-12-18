@@ -20,9 +20,14 @@ I'm an **AI Automation Engineer at [Stronghold Preservation](https://amithnaglap
 
 I work where messy real-world data meets a team that needs the answer today. That's taken me through post-merger automation at **TP ICAP**, DCF valuation and equity research at **QSMF**, and an **MSc in Artificial Intelligence in Business (First)** at Queen's University Belfast.
 
+### 🔭 What I'm working on right now
+
 - 🔨 **Building:** the Stronghold Site Survey app, with on-site capture, reviewer sign-off and Outlook + Notion integrations
-- 📝 **Researching:** retrieval-augmented generation (RAG) for time-series data
-- 🎮 **Side project:** *Sky Road*, a Pygame driving game from my studio, Antilope Studio
+- 🏗️ **Consulting:** automating back-office work for small Northern Ireland firms, starting with a local construction company
+- 🤝 **Co-founding:** **Akhurath Consulting** as Co-Founder & Project Lead, where I run the projects and delivery side
+- 🧑‍🏫 **Teaching:** tutoring AI and data analysis, mostly Python, SQL, Power BI and automation
+- 📝 **Researching:** retrieval-augmented generation (RAG) for time-series data, written up as a paper
+- 🎮 **Side project:** *Sky Road*, a Pygame driving game with a manual gearbox, from my studio, Antilope Studio
 - 🌍 **Languages:** English, Hindi, Kannada · German (intermediate) · French (beginner)
 
 ---
@@ -44,9 +49,12 @@ I work where messy real-world data meets a team that needs the answer today. Tha
 | Role | Organisation | When |
 |:--|:--|:--|
 | **AI Automation Engineer** | Stronghold Preservation | 2026 – present |
+| **Co-Founder & Project Lead** | Akhurath Consulting | 2026 – present |
+| **Tutor, AI & Data Analysis** | Freelance | 2026 – present |
 | **Group Technology / Data Operations Intern** | TP ICAP Group | 2026 |
 | **Finance Analyst** | QSMF | Alongside the MSc |
 | **Data Engineering** | Proofile.in | Earlier |
+| **Guest Lecturer** (Electrical Engineering, EV systems, Computer Networks) | VTU-affiliated colleges, India | Earlier |
 | **IoT Intern** | Schneider Electric | Earlier |
 
 **Education:** MSc Artificial Intelligence in Business, *First*, Queen's University Belfast · BEng (Hons) Electronics & Communication Engineering, Vidyavardhaka College of Engineering
