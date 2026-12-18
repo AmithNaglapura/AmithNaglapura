@@ -7,6 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amithnaglapura.github.io/AmithNaglapura/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amithnaglaupra/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amithnaglapura@gmail.com)
+[![Follow on GitHub](https://img.shields.io/github/followers/AmithNaglapura?label=Follow&style=for-the-badge&logo=github&color=181717)](https://github.com/AmithNaglapura?tab=followers)
 ![Open to roles](https://img.shields.io/badge/Open_to-AI_%26_automation_roles-22c55e?style=for-the-badge)
 
 </div>
@@ -93,11 +94,11 @@ More projects, an interactive career map and a terminal you can type into are on
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmithNaglapura&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AmithNaglapura&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmithNaglapura&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="160" alt="Top languages"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=AmithNaglapura&theme=tokyonight&hide_border=true" height="160" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=AmithNaglapura&theme=tokyonight&hide_border=true" height="160" alt="Contribution streak"/>
 </p>
 
 ---
