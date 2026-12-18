@@ -130,6 +130,7 @@ I work where messy real-world data meets a team that needs the answer today. Tha
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=AmithNaglapura&theme=dark&hide_border=true&background=09090B&ring=60A5FA&fire=F43F5E&currStreakLabel=60A5FA" alt="GitHub streak" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmithNaglapura&layout=compact&theme=transparent&hide_border=true&title_color=60A5FA&text_color=e4e4e7&langs_count=6" alt="Most used languages" height="165"/>
 
 </div>
 
